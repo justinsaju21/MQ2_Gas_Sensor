@@ -1,0 +1,20 @@
+# Arduino
+*.ino.cpp
+*.ino.hex
+*.ino.elf
+*.ino.bin
+*.ino.map
+*.ino.partitions.bin
+*.ino.bootloader.bin
+.pio/
+.vscode/
+build/
+output/
+**/*.tmp
+**/*.log
+**/*.tlog
+**/*.idb
+**/*.pdb
+__pycache__/
+*.pyc
+secrets.h
